@@ -1,0 +1,26 @@
+fastapi
+uvicorn[standard]
+pydantic
+pydantic-settings
+python-dotenv
+langchain
+langchain-groq
+langchain-community
+langgraph
+tavily-python
+python-multipart
+langchain-tavily
+
+# NEW DEPENDENCIES FOR DOCUMENT PROCESSING
+PyMuPDF
+pdfplumber
+python-docx
+openpyxl
+python-pptx
+pillow
+pytesseract
+chromadb
+sentence-transformers
+numpy
+tiktoken
+langchain-core
